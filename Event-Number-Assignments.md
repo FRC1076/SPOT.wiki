@@ -1,6 +1,6 @@
 # What is this?
 
-These event numbers are the data slots that SPOT will use in its database for each event.
+These event numbers are the data slots that SPOT will use in its database for each event. The code in parentheses is the The Blue Alliance event key.
 
 # 2025 Reefscape
 
@@ -10,11 +10,11 @@ These event numbers are the data slots that SPOT will use in its database for ea
 
 22 = Testing
 
-**22 = St. Joseph**
+**22 = St. Joseph** (2025misjo)
 
 23 = Unassigned
 
-**24 = Saline**
+**24 = Saline** (2025misal)
 
 25 = Unassigned
 
