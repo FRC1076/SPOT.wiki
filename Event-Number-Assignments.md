@@ -4,7 +4,9 @@ These event numbers are the data slots that SPOT will use in its database for ea
 
 # 2025 Reefscape
 
-20 = Testing
+19 = Unassigned
+
+20 = Testing (2025isde1)
 
 21 = Testing
 
